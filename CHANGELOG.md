@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/unfunco/terraform-aws-eks-auto-mode/compare/v0.1.0...v0.1.1) (2026-11-29)
+
+
+### 🧹 Miscellaneous
+
+* Bump terraform-aws-modules/vpc/aws in examples ([#48](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/48)) ([d11e28a](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/d11e28af73afa29210adb89c391f9ff16f6cd735))
+* Standardise changelog emoji sections ([#46](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/46)) ([10de29a](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/10de29ad8339ad5867ec6e8b244cfefe2b76130a))
+
 ## 0.1.0 (2026-11-14)
 
 
