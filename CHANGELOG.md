@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.1](https://github.com/unfunco/terraform-aws-eks-auto-mode/compare/v0.1.0...v0.1.1) (2026-12-07)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#51](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/51)) ([624266f](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/624266faa2eb2f10150c90a71a454c24389a13ca))
+
+
+### 🧹 Miscellaneous
+
+* Bump terraform-aws-modules/vpc/aws in examples ([#48](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/48)) ([d11e28a](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/d11e28af73afa29210adb89c391f9ff16f6cd735))
+* Bump terraform-aws-modules/vpc/aws in examples ([#49](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/49)) ([1ebcbb9](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/1ebcbb9a777a30d0ba9b02bde183dafd0a4330a8))
+* Standardise changelog emoji sections ([#46](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/46)) ([10de29a](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/10de29ad8339ad5867ec6e8b244cfefe2b76130a))
+* Upgrade Terraform to v1.17.3 ([#50](https://github.com/unfunco/terraform-aws-eks-auto-mode/issues/50)) ([bf98d4a](https://github.com/unfunco/terraform-aws-eks-auto-mode/commit/bf98d4ae751fceda6eda20a56a9eee45c684cf08))
+
 ## 0.1.0 (2026-11-14)
 
 
