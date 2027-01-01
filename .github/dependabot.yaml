@@ -2,6 +2,8 @@ version: 2
 
 updates:
 - package-ecosystem: github-actions
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
@@ -17,13 +19,17 @@ updates:
     day: sunday
     interval: weekly
 - package-ecosystem: terraform
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
   cooldown:
     default-days: 7
   directories:
+  - /
   - /examples/*
+  - /modules/ci-iam-policy
   labels:
   - automata 🤖
   - chore 🧹
